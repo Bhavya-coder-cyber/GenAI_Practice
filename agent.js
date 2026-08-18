@@ -95,13 +95,13 @@ async function main() {
     {
       role: 'user',
       content:
-        'In the current directly, read the changes via git and push the changes to github with good commit message',
+        'Hey, go to todo_app and remove all the "" and \ which are placed at improper places and improve its performance.',
     },
   ];
 
   while (true) {
     const response = await client.chat.completions.create({
-      model: 'gpt-4.1-mini',
+      model: 'gpt-4.1',
       messages: messages,
     });
 
